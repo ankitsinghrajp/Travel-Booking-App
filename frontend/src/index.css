@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Travel Booking App Design System - Modern travel-focused theme */
+
+@layer base {
+  :root {
+    /* Core backgrounds */
+    --background: 0 0% 100%;
+    --foreground: 215 25% 12%;
+
+    /* Cards and surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 12%;
+
+    /* Popovers and overlays */
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 12%;
+
+    /* Travel blue primary - sky/ocean inspired */
+    --primary: 207 89% 42%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 207 89% 65%;
+    --primary-dark: 207 89% 32%;
+
+    /* Warm coral secondary - sunset inspired */
+    --secondary: 16 82% 94%;
+    --secondary-foreground: 16 82% 20%;
+    --coral: 16 82% 59%;
+    --coral-foreground: 0 0% 100%;
+
+    /* Ocean teal accent */
+    --accent: 187 85% 88%;
+    --accent-foreground: 187 85% 25%;
+    --teal: 187 85% 45%;
+    --teal-foreground: 0 0% 100%;
+
+    /* Neutral grays */
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    /* Status colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 207 89% 42%;
+
+    /* Travel-specific gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(207 89% 42%), hsl(187 85% 45%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(210 20% 98%));
+    --gradient-ocean: linear-gradient(180deg, hsl(207 89% 65%), hsl(207 89% 42%));
+    --gradient-sunset: linear-gradient(135deg, hsl(16 82% 59%), hsl(38 92% 50%));
+
+    /* Shadows and effects */
+    --shadow-travel: 0 4px 20px -2px hsl(207 89% 42% / 0.15);
+    --shadow-card: 0 2px 10px -1px hsl(215 25% 12% / 0.08);
+    --shadow-hover: 0 8px 30px -4px hsl(207 89% 42% / 0.25);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark mode backgrounds */
+    --background: 215 28% 9%;
+    --foreground: 210 40% 98%;
+
+    /* Dark cards and surfaces */
+    --card: 215 28% 12%;
+    --card-foreground: 210 40% 98%;
+
+    /* Dark popovers */
+    --popover: 215 28% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Dark mode travel colors */
+    --primary: 207 89% 65%;
+    --primary-foreground: 215 28% 9%;
+    --primary-light: 207 89% 75%;
+    --primary-dark: 207 89% 55%;
+
+    /* Dark coral */
+    --secondary: 215 28% 15%;
+    --secondary-foreground: 210 40% 98%;
+    --coral: 16 82% 65%;
+    --coral-foreground: 215 28% 9%;
+
+    /* Dark teal */
+    --accent: 215 28% 15%;
+    --accent-foreground: 210 40% 98%;
+    --teal: 187 85% 55%;
+    --teal-foreground: 215 28% 9%;
+
+    /* Dark neutrals */
+    --muted: 215 28% 15%;
+    --muted-foreground: 217 9% 65%;
+
+    /* Dark status colors */
+    --destructive: 0 84% 70%;
+    --destructive-foreground: 215 28% 9%;
+    --success: 142 76% 50%;
+    --success-foreground: 215 28% 9%;
+    --warning: 38 92% 60%;
+    --warning-foreground: 215 28% 9%;
+
+    /* Dark borders and inputs */
+    --border: 215 28% 18%;
+    --input: 215 28% 18%;
+    --ring: 207 89% 65%;
+
+    /* Dark gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(207 89% 35%), hsl(187 85% 35%));
+    --gradient-card: linear-gradient(145deg, hsl(215 28% 12%), hsl(215 28% 15%));
+    --gradient-ocean: linear-gradient(180deg, hsl(207 89% 55%), hsl(207 89% 35%));
+    --gradient-sunset: linear-gradient(135deg, hsl(16 82% 55%), hsl(38 92% 55%));
+
+    /* Dark shadows */
+    --shadow-travel: 0 4px 20px -2px hsl(215 28% 9% / 0.4);
+    --shadow-card: 0 2px 10px -1px hsl(215 28% 9% / 0.3);
+    --shadow-hover: 0 8px 30px -4px hsl(215 28% 9% / 0.5);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
